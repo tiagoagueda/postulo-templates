@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: postulo-templates\n"
 "Report-Msgid-Bugs-To: https://source.tiagoagueda.com/postulo/postulo-templates/issues\n"
-"PO-Revision-Date: 2026-11-16 10:00+0000\n"
+"PO-Revision-Date: 2026-12-27 07:54+0000\n"
 "Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Romansh <https://translate.tiagoagueda.com/projects/postulo/plugin-templates/rm/>\n"
 "Language: rm\n"
@@ -90,18 +90,19 @@ msgstr "Models da documents"
 
 #. The last line of a report laid out for France Travail. It must say plainly that the person made the list from their own records and that it is not an official France Travail form. Keep "France Travail" and "Postulo" as they are.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
+#, fuzzy
 msgid "Drawn up by the person named above from their own records, with Postulo. This is their own list, not a France Travail form."
-msgstr ""
+msgstr "Fatg da la persuna numnada survart sin basa da sias atgnas datas, cun Postulo. Quai è sia atgna glista, betg in formular da France Travail."
 
 #. Table heading: the employer the interview was with. In French: « Entreprise ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Employer"
-msgstr ""
+msgstr "Patrun"
 
 #. Table heading: the employer applied to, with the town of the job beneath. In French: « Entreprise et lieu ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Employer and place"
-msgstr ""
+msgstr "Patrun e lieu"
 
 #. A level of the European Qualifications Framework (1 to 8) printed beside a qualification, for example EQF level 6.
 #: src/postulo_templates/templates/postulo_templates/europass/cv.html
@@ -133,7 +134,7 @@ msgstr "Chattà via"
 #. Label before an empty line on which the person writes their France Travail identifier by hand. In French: « Identifiant France Travail ». Keep "France Travail" as it is: it is the name of the French public employment service.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "France Travail identifier"
-msgstr ""
+msgstr "Identificatur da France Travail"
 
 #: src/postulo_templates/plugin.py
 #, fuzzy
@@ -142,8 +143,9 @@ msgstr "Rapport da surdada"
 
 #. Table heading: how the application was made, for example by email, on the company's website or through the employment service. In French: « Mode de candidature ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
+#, fuzzy
 msgid "How"
-msgstr ""
+msgstr "Moda da la candidatura"
 
 #. Heading above a short list of totals for the period (applications sent, interviews).
 #. Heading above a short list of totals for the period (applications sent, replies, interviews, offers).
@@ -161,8 +163,9 @@ msgstr "Discurs absolvids"
 
 #. Heading above the table of the job interviews attended in the period, in a report laid out for France Travail. In French: « Entretiens d'embauche ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
+#, fuzzy
 msgid "Job interviews"
-msgstr ""
+msgstr "Discurs da candidatura"
 
 #. The title at the top of the report handed to an employment service or adviser.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
@@ -172,13 +175,14 @@ msgstr "Rapport davart la tschertga da lavur"
 
 #. The name of a layout of the job-search report, in the list of layouts. It is laid out for France Travail, the French public employment service; keep "(France)". In French: « Relevé des démarches (France) ».
 #: src/postulo_templates/plugin.py
+#, fuzzy
 msgid "Job-search steps (France)"
-msgstr ""
+msgstr "Pass da la tschertga da plazza (Frantscha)"
 
 #. Table heading: the kind of interview, for example by phone, by video or on site. In French: « Type d'entretien ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Kind"
-msgstr ""
+msgstr "Tip da discurs"
 
 #. Table heading: the date of the latest event on that application.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
@@ -216,7 +220,7 @@ msgstr "Restrenschì tenor"
 #. Said in place of the table of interviews when none took place in the period.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "No interview in this period."
-msgstr ""
+msgstr "Nagin discurs en questa perioda."
 
 #. Table heading of the first column: the row number, abbreviated. Keep it very short; it sits above a one- or two-digit number.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
@@ -278,7 +282,7 @@ msgstr "Portfolio"
 #. Table heading: the job title the interview was for. In French: « Poste ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Position"
-msgstr ""
+msgstr "Funcziun"
 
 #: src/postulo_templates/plugin.py
 msgid "Postulo Templates"
@@ -308,8 +312,9 @@ msgstr "Creà ils %(produced)s"
 
 #. The title of a job-search report laid out for France Travail, the French public employment service. The official French term is « démarches de recherche d'emploi »; in French the title reads « Relevé des démarches de recherche d'emploi ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
+#, fuzzy
 msgid "Record of job-search steps"
-msgstr ""
+msgstr "Protocol dals pass da la tschertga da plazza"
 
 #: src/postulo_templates/plugin.py
 #, fuzzy
@@ -329,7 +334,7 @@ msgstr "Refus"
 #. Table heading: where the application stands now, with the date of the latest event. In French: « Suite donnée » or « Résultat ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Result"
-msgstr ""
+msgstr "Resultat"
 
 #. Table heading: the job title applied for.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
@@ -345,8 +350,9 @@ msgstr "Suttascripziun"
 
 #. Caption under an empty line on which the person writes by hand the town where they sign, at the end of a report laid out for France Travail. In French: « Fait à ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
+#, fuzzy
 msgid "Signed at"
-msgstr ""
+msgstr "Suttascrit a"
 
 #. Table heading: where the application stands, for example sent, interview or rejected.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
@@ -361,8 +367,9 @@ msgstr "Las emprimas %(count)s da %(total)s retgas; las autras èn en la tabella
 
 #. A note under the table of applications, in a report laid out for France Travail. France Travail asks for the copies of the applications and the employers' replies as proof; this list only summarises them.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
+#, fuzzy
 msgid "This list summarises the applications. The copies of the applications and the employers' replies are the supporting documents."
-msgstr ""
+msgstr "Questa glista resumescha las candidaturas. Las copias da las candidaturas e las respostas dals patruns èn ils documents da cumprova."
 
 #. Label of a total: how many applications were sent through the public employment service. The number comes before it.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html

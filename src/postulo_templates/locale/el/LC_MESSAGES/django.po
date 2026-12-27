@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: postulo-templates\n"
 "Report-Msgid-Bugs-To: https://source.tiagoagueda.com/postulo/postulo-templates/issues\n"
-"PO-Revision-Date: 2026-11-16 09:59+0000\n"
+"PO-Revision-Date: 2026-12-27 03:22+0000\n"
 "Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Greek <https://translate.tiagoagueda.com/projects/postulo/plugin-templates/el/>\n"
 "Language: el\n"
@@ -88,17 +88,17 @@ msgstr "Πρότυπα εγγράφων"
 #. The last line of a report laid out for France Travail. It must say plainly that the person made the list from their own records and that it is not an official France Travail form. Keep "France Travail" and "Postulo" as they are.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Drawn up by the person named above from their own records, with Postulo. This is their own list, not a France Travail form."
-msgstr ""
+msgstr "Συντάχθηκε από το πρόσωπο που αναφέρεται παραπάνω, με βάση τα δικά του αρχεία, με το Postulo. Είναι δικός του κατάλογος, όχι έντυπο της France Travail."
 
 #. Table heading: the employer the interview was with. In French: « Entreprise ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Employer"
-msgstr ""
+msgstr "Εργοδότης"
 
 #. Table heading: the employer applied to, with the town of the job beneath. In French: « Entreprise et lieu ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Employer and place"
-msgstr ""
+msgstr "Εργοδότης και τόπος"
 
 #. A level of the European Qualifications Framework (1 to 8) printed beside a qualification, for example EQF level 6.
 #: src/postulo_templates/templates/postulo_templates/europass/cv.html
@@ -129,7 +129,7 @@ msgstr "Βρέθηκε μέσω"
 #. Label before an empty line on which the person writes their France Travail identifier by hand. In French: « Identifiant France Travail ». Keep "France Travail" as it is: it is the name of the French public employment service.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "France Travail identifier"
-msgstr ""
+msgstr "Αναγνωριστικό France Travail"
 
 #: src/postulo_templates/plugin.py
 #, fuzzy
@@ -139,7 +139,7 @@ msgstr "Έκθεση παράδοσης"
 #. Table heading: how the application was made, for example by email, on the company's website or through the employment service. In French: « Mode de candidature ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "How"
-msgstr ""
+msgstr "Τρόπος υποβολής"
 
 #. Heading above a short list of totals for the period (applications sent, interviews).
 #. Heading above a short list of totals for the period (applications sent, replies, interviews, offers).
@@ -157,7 +157,7 @@ msgstr "Συνεντεύξεις στις οποίες παρευρέθηκε"
 #. Heading above the table of the job interviews attended in the period, in a report laid out for France Travail. In French: « Entretiens d'embauche ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Job interviews"
-msgstr ""
+msgstr "Συνεντεύξεις εργασίας"
 
 #. The title at the top of the report handed to an employment service or adviser.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
@@ -167,12 +167,12 @@ msgstr "Έκθεση αναζήτησης εργασίας"
 #. The name of a layout of the job-search report, in the list of layouts. It is laid out for France Travail, the French public employment service; keep "(France)". In French: « Relevé des démarches (France) ».
 #: src/postulo_templates/plugin.py
 msgid "Job-search steps (France)"
-msgstr ""
+msgstr "Ενέργειες αναζήτησης εργασίας (Γαλλία)"
 
 #. Table heading: the kind of interview, for example by phone, by video or on site. In French: « Type d'entretien ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Kind"
-msgstr ""
+msgstr "Είδος"
 
 #. Table heading: the date of the latest event on that application.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
@@ -208,7 +208,7 @@ msgstr "Περιορισμένο κατά"
 #. Said in place of the table of interviews when none took place in the period.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "No interview in this period."
-msgstr ""
+msgstr "Καμία συνέντευξη σε αυτή την περίοδο."
 
 #. Table heading of the first column: the row number, abbreviated. Keep it very short; it sits above a one- or two-digit number.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
@@ -270,7 +270,7 @@ msgstr "Χαρτοφυλάκιο"
 #. Table heading: the job title the interview was for. In French: « Poste ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Position"
-msgstr ""
+msgstr "Θέση"
 
 #: src/postulo_templates/plugin.py
 msgid "Postulo Templates"
@@ -300,7 +300,7 @@ msgstr "Εκδόθηκε στις %(produced)s"
 #. The title of a job-search report laid out for France Travail, the French public employment service. The official French term is « démarches de recherche d'emploi »; in French the title reads « Relevé des démarches de recherche d'emploi ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Record of job-search steps"
-msgstr ""
+msgstr "Κατάσταση ενεργειών αναζήτησης εργασίας"
 
 #: src/postulo_templates/plugin.py
 #, fuzzy
@@ -320,7 +320,7 @@ msgstr "Απορρίψεις"
 #. Table heading: where the application stands now, with the date of the latest event. In French: « Suite donnée » or « Résultat ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Result"
-msgstr ""
+msgstr "Αποτέλεσμα"
 
 #. Table heading: the job title applied for.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
@@ -336,7 +336,7 @@ msgstr "Υπογραφή"
 #. Caption under an empty line on which the person writes by hand the town where they sign, at the end of a report laid out for France Travail. In French: « Fait à ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Signed at"
-msgstr ""
+msgstr "Τόπος υπογραφής"
 
 #. Table heading: where the application stands, for example sent, interview or rejected.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
@@ -352,7 +352,7 @@ msgstr "Οι πρώτες %(count)s από %(total)s γραμμές· οι υπ�
 #. A note under the table of applications, in a report laid out for France Travail. France Travail asks for the copies of the applications and the employers' replies as proof; this list only summarises them.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "This list summarises the applications. The copies of the applications and the employers' replies are the supporting documents."
-msgstr ""
+msgstr "Αυτός ο κατάλογος συνοψίζει τις αιτήσεις. Τα δικαιολογητικά είναι τα αντίγραφα των αιτήσεων και οι απαντήσεις των εργοδοτών."
 
 #. Label of a total: how many applications were sent through the public employment service. The number comes before it.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html

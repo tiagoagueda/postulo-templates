@@ -5,8 +5,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: postulo-templates\n"
 "Report-Msgid-Bugs-To: https://source.tiagoagueda.com/postulo/postulo-templates/issues\n"
-"PO-Revision-Date: 2026-10-22 22:07+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-25 17:47+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Nyanja <https://translate.tiagoagueda.com/projects/postulo/plugin-templates/ny/>\n"
 "Language: ny\n"
 "MIME-Version: 1.0\n"
@@ -20,57 +20,59 @@ msgstr ""
 #, python-format
 msgid "%(total)s row"
 msgid_plural "%(total)s rows"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Mzere %(total)s"
+msgstr[1] "Mizere %(total)s"
 
 #. Label of a total: the average number of applications sent per week. The number comes before it.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "A week, on average"
-msgstr ""
+msgstr "Pa mlungu, pa avareji"
 
 #. Label before the name of the person's adviser at the employment office, in the details block at the top. In French: « Conseiller ou conseillère ».
 #. Label before the name of the person's adviser at the employment office, in the details block at the top.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "Adviser"
-msgstr ""
+msgstr "Mlangizi"
 
 #: src/postulo_templates/plugin.py
+#, fuzzy
 msgid "Applicant tracking"
-msgstr ""
+msgstr "Kutsatira ofunsira ntchito"
 
 #. A note under the table of applications.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "Applications drafted but never sent are not counted."
-msgstr ""
+msgstr "Mapempho a ntchito amene analembedwa koma sanatumizidwe sawerengedwa."
 
 #. Heading above the table of the job applications sent in the period, in a report laid out for France Travail. In French: « Candidatures ».
 #. Label of a total: how many applications were sent in the period. The number comes before it.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "Applications sent"
-msgstr ""
+msgstr "Mapempho a ntchito otumizidwa"
 
 #. Table heading: the date the application was sent.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "Applied on"
-msgstr ""
+msgstr "Tsiku lofunsira"
 
 #. Label of a total: how many appointments at the employment office the person attended. The number comes before it.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
+#, fuzzy
 msgid "Appointments attended"
-msgstr ""
+msgstr "Nthawi zokumana zochitika"
 
 #. Table heading: the employer the application was sent to.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "Company"
-msgstr ""
+msgstr "Kampani"
 
 #. The title at the top of the CV.
 #: src/postulo_templates/templates/postulo_templates/europass/cv.html
 msgid "Curriculum Vitae"
-msgstr ""
+msgstr "Curriculum Vitae"
 
 #. Table heading: the date the application was sent. In French: « Date ».
 #. Table heading: the day the interview took place. In French: « Date ».
@@ -78,284 +80,296 @@ msgstr ""
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "Date"
-msgstr ""
+msgstr "Tsiku"
 
 #: src/postulo_templates/plugin.py
 msgid "Document templates"
-msgstr ""
+msgstr "Matempuleti a zikalata"
 
 #. The last line of a report laid out for France Travail. It must say plainly that the person made the list from their own records and that it is not an official France Travail form. Keep "France Travail" and "Postulo" as they are.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Drawn up by the person named above from their own records, with Postulo. This is their own list, not a France Travail form."
-msgstr ""
+msgstr "Lakonzedwa ndi munthu wotchulidwa pamwambapa kuchokera m’marekodi ake, pogwiritsa ntchito Postulo. Uwu ndi mndandanda wake, osati fomu ya France Travail."
 
 #. Table heading: the employer the interview was with. In French: « Entreprise ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Employer"
-msgstr ""
+msgstr "Wolemba ntchito"
 
 #. Table heading: the employer applied to, with the town of the job beneath. In French: « Entreprise et lieu ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Employer and place"
-msgstr ""
+msgstr "Wolemba ntchito ndi malo"
 
 #. A level of the European Qualifications Framework (1 to 8) printed beside a qualification, for example EQF level 6.
 #: src/postulo_templates/templates/postulo_templates/europass/cv.html
 #, python-format
 msgid "EQF level %(level)s"
-msgstr ""
+msgstr "Mlingo wa EQF %(level)s"
 
 #: src/postulo_templates/plugin.py
 msgid "Europass layout"
-msgstr ""
+msgstr "Masanjidwe a Europass"
 
 #. Heading above the table that lists every application sent in the period, oldest first.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "Every application, in order"
-msgstr ""
+msgstr "Mapempho a ntchito onse, motsatira ndondomeko"
 
 #. Label of a total: how many employers replied for the first time in the period. The number comes before it.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "First replies"
-msgstr ""
+msgstr "Mayankho oyamba"
 
 #. Table heading: where the job was found, for example a job board or a contact.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "Found via"
-msgstr ""
+msgstr "Kumene inapezeka"
 
 #. Label before an empty line on which the person writes their France Travail identifier by hand. In French: « Identifiant France Travail ». Keep "France Travail" as it is: it is the name of the French public employment service.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "France Travail identifier"
-msgstr ""
+msgstr "Chizindikiritso cha France Travail"
 
 #: src/postulo_templates/plugin.py
+#, fuzzy
 msgid "Hand-over report"
-msgstr ""
+msgstr "Lipoti lopereka kwa mlangizi"
 
 #. Table heading: how the application was made, for example by email, on the company's website or through the employment service. In French: « Mode de candidature ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "How"
-msgstr ""
+msgstr "Njira yofunsirira"
 
 #. Heading above a short list of totals for the period (applications sent, interviews).
 #. Heading above a short list of totals for the period (applications sent, replies, interviews, offers).
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "In figures"
-msgstr ""
+msgstr "M’ziwerengero"
 
 #. Label of a total: how many interviews the person attended in the period. The number comes before it.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
+#, fuzzy
 msgid "Interviews attended"
-msgstr ""
+msgstr "Maintavyu ochitika"
 
 #. Heading above the table of the job interviews attended in the period, in a report laid out for France Travail. In French: « Entretiens d'embauche ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Job interviews"
-msgstr ""
+msgstr "Maintavyu a ntchito"
 
 #. The title at the top of the report handed to an employment service or adviser.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "Job search report"
-msgstr ""
+msgstr "Lipoti la kufufuza ntchito"
 
 #. The name of a layout of the job-search report, in the list of layouts. It is laid out for France Travail, the French public employment service; keep "(France)". In French: « Relevé des démarches (France) ».
 #: src/postulo_templates/plugin.py
+#, fuzzy
 msgid "Job-search steps (France)"
-msgstr ""
+msgstr "Zochita pofufuza ntchito (France)"
 
 #. Table heading: the kind of interview, for example by phone, by video or on site. In French: « Type d'entretien ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Kind"
-msgstr ""
+msgstr "Mtundu"
 
 #. Table heading: the date of the latest event on that application.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "Last activity"
-msgstr ""
+msgstr "Chochitika chomaliza"
 
 #. A line under the languages table explaining that its levels (A1 to C2) follow the CEFR.
 #: src/postulo_templates/templates/postulo_templates/europass/cv.html
+#, fuzzy
 msgid "Levels: Common European Framework of Reference for Languages"
-msgstr ""
+msgstr "Milingo: Common European Framework of Reference for Languages"
 
 #: src/postulo_templates/plugin.py
+#, fuzzy
 msgid "More themes to set a CV or a portfolio in, beside Postulo's own: one a hiring system reads cleanly and one laid out as the Europass CV is. Switched off, the themes are no longer offered, and a document set in one of them is drawn in the plain theme until it is switched on again."
-msgstr ""
+msgstr "Matemu ena okonzera CV kapena potifoliyo, kuwonjezera pa a Postulo yomwe: limodzi limene makina olembera ntchito amawerenga bwino ndi lina losanjidwa ngati CV ya Europass. Ikazimitsidwa, matemuwo saperekedwanso, ndipo chikalata chokonzedwa mu limodzi mwa iwo chimajambulidwa mu temu wamba mpaka itayatsidwanso."
 
 #. Label before the person's first language(s) in the languages section; the (s) is for one or several.
 #: src/postulo_templates/templates/postulo_templates/europass/cv.html
+#, fuzzy
 msgid "Mother tongue(s)"
-msgstr ""
+msgstr "Chilankhulo (zilankhulo) chobadwa nacho"
 
 #. Label before the name of the person the report is about, in the details block at the top.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "Name"
-msgstr ""
+msgstr "Dzina"
 
 #. Printed in the header of an exported list, before the filters that narrowed it (for example status: interview).
 #: src/postulo_templates/templates/postulo_templates/records/list.html
+#, fuzzy
 msgid "Narrowed by"
-msgstr ""
+msgstr "Zosefedwa ndi"
 
 #. Said in place of the table of interviews when none took place in the period.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "No interview in this period."
-msgstr ""
+msgstr "Palibe intavyu m’nyengoyi."
 
 #. Table heading of the first column: the row number, abbreviated. Keep it very short; it sits above a one- or two-digit number.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
+#, fuzzy
 msgid "No."
-msgstr ""
+msgstr "Na."
 
 #. Said in place of an exported list when no row matches the filters.
 #: src/postulo_templates/templates/postulo_templates/records/list.html
 msgid "Nothing matches."
-msgstr ""
+msgstr "Palibe chopezeka."
 
 #. Said in place of the table when no application was sent in the period.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "Nothing was sent in this period."
-msgstr ""
+msgstr "Palibe chimene chinatumizidwa m’nyengoyi."
 
 #. Label of a total: how many job offers were received in the period. The number comes before it.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
+#, fuzzy
 msgid "Offers"
-msgstr ""
+msgstr "Ntchito zoperekedwa"
 
 #. Label before the name of the employment office the report is for, in the details block at the top. In French: « Agence ».
 #. Label before the name of the employment office the report is for, in the details block at the top.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "Office"
-msgstr ""
+msgstr "Ofesi"
 
 #. Label before the other languages the person speaks; the (s) is for one or several.
 #: src/postulo_templates/templates/postulo_templates/europass/cv.html
 msgid "Other language(s)"
-msgstr ""
+msgstr "Zilankhulo zina"
 
 #. Label before the dates the report covers (for example March 2026), in the details block at the top.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "Period"
-msgstr ""
+msgstr "Nyengo"
 
 #. Heading of the section with the person's contact details, in a CV laid out as the Europass CV is.
 #: src/postulo_templates/templates/postulo_templates/europass/cv.html
 msgid "Personal information"
-msgstr ""
+msgstr "Tsatanetsatane waumwini"
 
 #. Heading of the section holding the person's summary of themselves.
 #: src/postulo_templates/templates/postulo_templates/europass/cv.html
+#, fuzzy
 msgid "Personal statement"
-msgstr ""
+msgstr "Mawu onena za ine"
 
 #. Label of the portfolio, the document type, printed on a CV-like page that lists the person's projects first.
 #: src/postulo_templates/templates/postulo_templates/europass/cv.html
 msgid "Portfolio"
-msgstr ""
+msgstr "Potifoliyo"
 
 #. Table heading: the job title applied for. In French: « Poste ».
 #. Table heading: the job title the interview was for. In French: « Poste ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Position"
-msgstr ""
+msgstr "Udindo"
 
 #: src/postulo_templates/plugin.py
 msgid "Postulo Templates"
-msgstr ""
+msgstr "Matempuleti a Postulo"
 
 #. Printed after a dash where a job or study has no end date: for example March 2019 - present.
 #: src/postulo_templates/templates/postulo_templates/europass/cv.html
 msgid "present"
-msgstr ""
+msgstr "mpaka pano"
 
 #: src/postulo_templates/plugin.py
 msgid "Printed calendar"
-msgstr ""
+msgstr "Kalendala yosindikizidwa"
 
 #. Label before the date and time the report was produced, in the details block at the top.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "Produced"
-msgstr ""
+msgstr "Nthawi yopangidwa"
 
 #. Printed in the header of an exported list: the date and time it was produced.
 #: src/postulo_templates/templates/postulo_templates/records/list.html
 #, python-format
 msgid "Produced on %(produced)s"
-msgstr ""
+msgstr "Wapangidwa pa %(produced)s"
 
 #. The title of a job-search report laid out for France Travail, the French public employment service. The official French term is « démarches de recherche d'emploi »; in French the title reads « Relevé des démarches de recherche d'emploi ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
+#, fuzzy
 msgid "Record of job-search steps"
-msgstr ""
+msgstr "Rekodi ya zimene zachitika pofufuza ntchito"
 
 #: src/postulo_templates/plugin.py
 msgid "Records list"
-msgstr ""
+msgstr "Mndandanda wa marekodi"
 
 #. A closing line of the CV.
 #: src/postulo_templates/templates/postulo_templates/europass/cv.html
 msgid "References are available on request."
-msgstr ""
+msgstr "Mayina a ochitira umboni adzaperekedwa akafunsidwa."
 
 #. Label of a total: how many applications were turned down in the period. The number comes before it.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "Rejections"
-msgstr ""
+msgstr "Mapempho okanidwa"
 
 #. Table heading: where the application stands now, with the date of the latest event. In French: « Suite donnée » or « Résultat ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Result"
-msgstr ""
+msgstr "Zotsatira"
 
 #. Table heading: the job title applied for.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "Role"
-msgstr ""
+msgstr "Udindo"
 
 #. Caption under an empty line on which the person signs by hand, at the end of the report.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "Signature"
-msgstr ""
+msgstr "Saini"
 
 #. Caption under an empty line on which the person writes by hand the town where they sign, at the end of a report laid out for France Travail. In French: « Fait à ».
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "Signed at"
-msgstr ""
+msgstr "Lasainidwa ku"
 
 #. Table heading: where the application stands, for example sent, interview or rejected.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "Status"
-msgstr ""
+msgstr "Mkhalidwe"
 
 #. Printed in the header of an exported list that was cut short: how many rows are shown out of how many there are.
 #: src/postulo_templates/templates/postulo_templates/records/list.html
 #, python-format
 msgid "The first %(count)s of %(total)s rows; the rest are in the table."
-msgstr ""
+msgstr "Mizere %(count)s yoyamba mwa %(total)s; yotsalayo ili m’tebulo."
 
 #. A note under the table of applications, in a report laid out for France Travail. France Travail asks for the copies of the applications and the employers' replies as proof; this list only summarises them.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 msgid "This list summarises the applications. The copies of the applications and the employers' replies are the supporting documents."
-msgstr ""
+msgstr "Mndandandawu ukufotokoza mwachidule mapempho a ntchito. Makope a mapemphowo ndi mayankho a olemba ntchito ndiwo zikalata zochitira umboni."
 
 #. Label of a total: how many applications were sent through the public employment service. The number comes before it.
 #: src/postulo_templates/templates/postulo_templates/demarches/report.html
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
 msgid "Through the public employment service"
-msgstr ""
+msgstr "Kudzera mu ofesi ya boma ya za ntchito"
 
 #. Label of a total: how many weeks of the period had no application sent. The number comes before it.
 #: src/postulo_templates/templates/postulo_templates/handover/report.html
+#, fuzzy
 msgid "Weeks with none"
-msgstr ""
+msgstr "Milungu yopanda pempho"
